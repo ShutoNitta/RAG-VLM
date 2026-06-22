@@ -1,0 +1,26 @@
+{
+  "name": "image-rag",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "製品画像 類似検索＆周辺情報探索 RAGシステム",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "clear-db": "node scripts/clear-db.js",
+    "seed": "node scripts/seed.js",
+    "seed:gadgets": "node scripts/seed-gadgets.js",
+    "seed:extra": "node scripts/seed-extra.js",
+    "seed:fresh": "node scripts/clear-db.js && node scripts/seed-gadgets.js && node scripts/seed-extra.js",
+    "build": "cd frontend && npm run build",
+    "dev:ui": "cd frontend && npm run dev"
+  },
+  "dependencies": {
+    "@lancedb/lancedb": "^0.30.0",
+    "chromadb": "^1.9.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^2.2.0",
+    "uuid": "^11.1.1"
+  }
+}
